@@ -1,0 +1,33 @@
+<template>
+  <svg
+    width="80"
+    height="80"
+    viewBox="0 0 80 80"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <rect
+      x="12.0029"
+      y="11.3335"
+      width="56.6667"
+      height="40.6667"
+      rx="6"
+      stroke="white"
+      stroke-width="4"
+    />
+    <line
+      x1="12.6689"
+      y1="38.6665"
+      x2="67.3356"
+      y2="38.6665"
+      stroke="white"
+      stroke-width="8"
+    />
+    <path
+      d="M40.0023 62.6667L26.6689 69.6667V54H53.3356V69.6667L40.0023 62.6667Z"
+      fill="white"
+      stroke="white"
+      stroke-width="0.666667"
+    />
+  </svg>
+</template>
